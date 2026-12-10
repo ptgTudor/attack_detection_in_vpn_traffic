@@ -1,2 +1,2 @@
-# attack_detection_in_vpn_traffic
+# Attack detection in encrypted VPN traffic using VAE
 Exploring intrusion detection methods under encrypted payloads
